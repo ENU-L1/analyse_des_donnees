@@ -1,0 +1,9 @@
+https://www.geeksforgeeks.org/pandas/using-dictionary-to-remap-values-in-pandas-dataframe-columns/
+
+
+
+
+https://data.lacity.org/Public-Safety/Crime-Data-from-2020-to-2024/2nrs-mtv8/about_data
+
+https://apxml.com/courses/intro-data-cleaning-preprocessing/chapter-3-dealing-with-duplicate-data/identifying-partial-duplicates
+
