@@ -12,6 +12,7 @@
 
 ### Structure du projet
 
+```
 projet/
 ├── donnees/
 │   ├── brutes/                         # Jeux de données brutes
@@ -24,7 +25,7 @@ projet/
 ├── presentations/                     # Présentations
 ├── descriptions_donnees_crime/         # Description du projet et des données
 └── README.md                           # Documentation du projet
-
+```
 
 1. Cloner ou télécharger le projet.
 2. installer les bibliotheque nécéssaires:
