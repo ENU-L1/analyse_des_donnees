@@ -12,17 +12,19 @@
 
 ### Structure du projet
 
-projet_2_crimes_lapd/  
-│  
-├── donnees/brutes/                                    # jeu de données  
-├── donnees/traitees/                                  # jeu de données  
-├── notebooks/analyse_visualisation_donnees            # notebooks et scripte  
-├── notebooks/nettoyage_transformation_donnees         # notebooks et scripte  
-├── présentations/                                     # présentations  
-├── descriptions_donnees_crime                         # description du projet  
-└── README.md                                          # documentation du projet  
+projet/
+├── donnees/
+│   ├── brutes/                         # Jeux de données brutes
+│   └── traitees/                       # Jeux de données traitées
+│
+├── notebooks/
+│   ├── analyse_visualisation_donnees/  # Analyse et visualisation
+│   └── nettoyage_transformation_donnees/ # Nettoyage et transformation
+│
+├── presentations/                     # Présentations
+├── descriptions_donnees_crime/         # Description du projet et des données
+└── README.md                           # Documentation du projet
 
-### Comment lancer le projet
 
 1. Cloner ou télécharger le projet.
 2. installer les bibliotheque nécéssaires:
