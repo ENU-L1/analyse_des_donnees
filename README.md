@@ -14,10 +14,10 @@
 
 projet_2_crimes_lapd/
 │
-├── donnees/brutes/                                    # jeu de données
-├── donnees/traitees/                                  # jeu de données
-├── notebooks/analyse_visualisation_donnees            # notebooks et scripte
-├── notebooks/nettoyage_transformation_donnees         # notebooks et scripte
-├── présentations/                                     # présentations
-├── descriptions_donnees_crime                         # description du projet
-└── README.md                                          # documentation du projet
+├── donnees/brutes/                                    # jeu de données  
+├── donnees/traitees/                                  # jeu de données  
+├── notebooks/analyse_visualisation_donnees            # notebooks et scripte  
+├── notebooks/nettoyage_transformation_donnees         # notebooks et scripte  
+├── présentations/                                     # présentations  
+├── descriptions_donnees_crime                         # description du projet  
+└── README.md                                          # documentation du projet  
