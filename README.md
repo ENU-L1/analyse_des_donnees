@@ -15,6 +15,7 @@ Q2_zones_periodes.ipynb
 Q3_analyse_explore_donnees.ipynb
 Q4_prediction_model.ipynb
 README.md
+description données de crimes.pdf
 nettoyage_tranformation_donnees.ipynb
 ```
 
