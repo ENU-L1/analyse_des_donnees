@@ -1,4 +1,4 @@
-### Projet 2: Lutte contre la criminalité
+<img width="367" height="495" alt="image" src="https://github.com/user-attachments/assets/3d1e0e48-5539-45e0-9404-608d05714096" />### Projet 2: Lutte contre la criminalité
 
 ### Description
 
@@ -10,7 +10,19 @@
 3. Analyse: Analyse exploratoire des données, conclusions, résultats et recommandations.  
 5. Rapport: Rapport finale avec recommandations opérationnelles.  
 
-### Structure du projet
+### Structure du projet pour github
+
+```
+AED_Q2_zones_periodes.ipynb
+Q1_tendances_temps_geographie.ipynb
+Q2_zones_periodes.ipynb
+Q3_analyse_explore_donnees.ipynb
+Q4_prediction_model.ipynb
+README.md
+nettoyage_tranformation_donnees.ipynb
+```
+
+### Structure du projet pour fichier zip
 
 ```
 projet/
