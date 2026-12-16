@@ -10,7 +10,6 @@
 ### Structure du projet pour github
 
 ```
-AED_Q2_zones_periodes.ipynb
 Q1_tendances_temps_geographie.ipynb
 Q2_zones_periodes.ipynb
 Q3_analyse_explore_donnees.ipynb
