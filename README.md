@@ -1,7 +1,4 @@
-<img width="367" height="495" alt="image" src="https://github.com/user-attachments/assets/3d1e0e48-5539-45e0-9404-608d05714096" />### Projet 2: Lutte contre la criminalité
-
-### Description
-
+### Projet 2: Lutte contre la criminalité
 
 ### Methodologie
 
